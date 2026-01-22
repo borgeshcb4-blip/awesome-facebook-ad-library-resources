@@ -22,16 +22,17 @@ While tools like AdSpy and BigSpy help you *find* winning ads, **AdLibrary Downl
 *   **Offline Analysis:** Building your **swipe file** without needing to rely on a paid subscription.
 *   **Format Flexibility:** Supporting various video formats (1:1, 9:16, 4:5) for precise analysis.
 
-## 📚 Guides and Tutorials for Meta Ads Mastery
+## 📚 Real Guides and Tutorials for Meta Ads Mastery
 
-*   **[The Ultimate Guide to Facebook Ad Library for Dropshipping](https://example.com/dropshipping-guide)**: Learn how to use the Ad Library to find winning products and validate market demand.
-*   **[How to Build a High-Converting Ad Swipe File](https://example.com/swipe-file-guide)**: Strategies for organizing and utilizing your downloaded ad creatives for maximum impact.
-*   **[Mastering Creative Analysis with AdLibrary Downloader](https://adlibrarydownloader.pages.dev/guide)**: (Link to a future guide on your site) A step-by-step on how to use your downloaded HD videos for detailed creative deconstruction.
+*   **[Meta Ad Library Official Guide](https://www.facebook.com/business/help/251310312141701)**: The official documentation from Meta on how to use the Ad Library.
+*   **[The Ultimate Guide to Winning Campaigns (2026)](https://adintime.com/en/blog/facebook-ads-library-the-ultimate-guide-to-winning-campaigns-n299)**: A deep dive into analyzing competitor campaigns and identifying trends.
+*   **[Definitive Guide to Facebook Ad Library Strategies](https://swipekit.app/articles/facebook-ads-library)**: Advanced tips and tricks to get the most out of the library.
+*   **[How to Use Meta Ad Library for Competitor Research](https://commitagency.com/insights/using-the-meta-ad-library-for-competitor-research-and-creative-inspiration/)**: A step-by-step guide for creative inspiration.
 
-## 💡 Creative Inspiration & Trends
+## 💡 Creative Inspiration & API Resources
 
-*   **Top 10 Ad Formats of the Year**: Analysis of the most successful video and image ad formats.
-*   **Case Studies on Viral Ads**: Deconstructions of ads that achieved massive reach and engagement.
+*   **[Meta Ad Library API Documentation](https://www.facebook.com/ads/library/api/)**: For developers looking to perform customized searches at scale.
+*   **[Meta Brand Resource Center](https://www.meta.com/brand/resources/)**: Official assets and guidelines for showcasing content from Meta technologies.
 
 ## Contributing
 
